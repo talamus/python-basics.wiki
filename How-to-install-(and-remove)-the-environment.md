@@ -105,7 +105,9 @@ Now that we have an up-to-date system we can install some software.
 
 	sudo apt install -y \
 	    build-essential libssl-dev libffi-dev git \
-	    python3-pip python3-dev python3-venv \
+	    python3-pip python3-dev python3-venv
+
+(The slash character (`\`) means that the command continues on the next line.)
 
 I'm basically following these instructions:
 https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-ubuntu-20-04-quickstart
