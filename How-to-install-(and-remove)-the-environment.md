@@ -26,7 +26,7 @@ If you get an error message like:
 	WslRegisterDistribution failed with error: 0xc03a001a
 	Error: 0xc03a001a The requested operation could not be completed due to a virtual disk system limitation.  Virtual hard disk files must be uncompressed and unencrypted and must not be sparse.
 
-Then open the File Explorer and go to directory `C:\Users\YOUR_USER\AppData\Local\Packages`. Right click on directory named `CanonicalGroupLimited.UbuntuonWindows_...`, select **Properties > Advanced...**, and unselect both file compression and encryption.
+Then open the _File Explorer_ and go to directory `C:\Users\YOUR_USER\AppData\Local\Packages`. Right click on directory named `CanonicalGroupLimited.UbuntuonWindows_...`, select **Properties > Advanced...**, and unselect both file compression and encryption.
 
 After that you can re-run the previous `wsl.exe ...` command.
 
