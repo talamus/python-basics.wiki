@@ -109,11 +109,14 @@ Now that we have an up-to-date system we can install some software.
 
 (The slash character (`\`) means that the command continues on the next line.)
 
-I'm basically following these instructions:
-https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-ubuntu-20-04-quickstart
+I'm basically following these instructions:<br>
+https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server
 
 But, after all that you can start writing python programs!
 (Or run _Ansible_, or _RobotFramework_, or other python related stuff.)
+
+Here's an E-book about python coding:<br>
+https://www.digitalocean.com/community/books/digitalocean-ebook-how-to-code-in-python
 
 ### Removing the installation
 
