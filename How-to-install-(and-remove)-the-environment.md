@@ -99,6 +99,20 @@ So let's upgrade them. Type (and follow with your password if prompted):
 
 In the future you can use these two commands to keep your Ubuntu system upgraded.
 
+### 3. Installing additional software
+
+Now that we have an up-to-date system we can install some software.
+
+	sudo apt install -y \
+	    build-essential libssl-dev libffi-dev git \
+	    python3-pip python3-dev python3-venv \
+
+I'm basically following these instructions:
+https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-ubuntu-20-04-quickstart
+
+But, after all that you can start writing python programs!
+(Or run _Ansible_, or _RobotFramework_, or other python related stuff.)
+
 ### Removing the installation
 
 When you do not need the environment anymore, you can remove Ubuntu with the following command (run in a PowerShell window with administrative rights):
