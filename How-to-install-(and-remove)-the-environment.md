@@ -70,7 +70,6 @@ After re-typing the same password, the installation is done. Output:
 	0 updates can be installed immediately.
 	0 of these updates are security updates.
 
-
 	The list of available updates is more than a week old.
 	To check for new updates run: sudo apt update
 
