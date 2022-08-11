@@ -19,7 +19,16 @@ Output:
 	Downloading: Ubuntu
 	The requested operation is successful. Changes will not be effective until the system is rebooted.
 
-Reboot the computer.
+Reboot the computer, and Ubuntu will install.
+
+If you get an error message like:
+
+	WslRegisterDistribution failed with error: 0xc03a001a
+	Error: 0xc03a001a The requested operation could not be completed due to a virtual disk system limitation.  Virtual hard disk files must be uncompressed and unencrypted and must not be sparse.
+
+Then open the File Explorer and go to directory `C:\Users\YOUR_USER\AppData\Local\Packages`. Right click on directory named `CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc`, select Properties > Advanced..., and unselect both file compression and encryption.
+
+After that you can re-run the `wsl.exe ...` command.
 
 ### Removing the installation
 
