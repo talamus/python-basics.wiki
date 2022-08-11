@@ -96,7 +96,7 @@ So let's upgrade them. Type (and follow with your password if prompted):
 
 	sudo apt upgrade -y
 
-In the future you can use these two commands to keep your Ubuntu system upgraded.
+In the future you can use these two commands to keep your Ubuntu system up-to-date.
 
 ### 3. Installing additional software
 
