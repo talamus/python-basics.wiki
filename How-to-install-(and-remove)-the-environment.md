@@ -1,7 +1,7 @@
 Here's some basic instructions for getting the environment up and running.
 Windows 10 or newer is assumed.
 
-### 1. Install WSL2 (_Windows Subsystem for Linux 2_) and Ubuntu
+### 1. Installing the WSL2 (_Windows Subsystem for Linux 2_) and Ubuntu
 
 Open PowerShell with administrative rights and run the following command:
 
@@ -29,6 +29,75 @@ If you get an error message like:
 Then open the File Explorer and go to directory `C:\Users\YOUR_USER\AppData\Local\Packages`. Right click on directory named `CanonicalGroupLimited.UbuntuonWindows_...`, select **Properties > Advanced...**, and unselect both file compression and encryption.
 
 After that you can re-run the previous `wsl.exe ...` command.
+
+After Ubuntu installation is done you will get a prompt like this:
+
+	Installing, this may take a few minutes...
+	Please create a default UNIX user account. The username does not need to match your Windows username.
+	For more information visit: https://aka.ms/wslusers
+	Enter new UNIX username:
+
+Type a short username (use lowercase letters only, no spaces or special characters), f.ex. `amauran`, `tero`, `nipnip`...
+You will be asked a password:
+
+	New password:
+
+Type a simple one, because this is not going to be a public system, and you are going to type the password a lot.
+
+**Note:** The cursor will not move when you are typing the password!
+
+After re-typing the same password, the installation is done. Output: 
+
+	Retype new password:
+	passwd: password updated successfully
+	Installation successful!
+	To run a command as administrator (user "root"), use "sudo <command>".
+	See "man sudo_root" for details.
+
+	Welcome to Ubuntu 20.04 LTS (GNU/Linux 5.10.16.3-microsoft-standard-WSL2 x86_64)
+
+	 * Documentation:  https://help.ubuntu.com
+	 * Management:     https://landscape.canonical.com
+	 * Support:        https://ubuntu.com/advantage
+
+	  System information as of Thu Aug 11 18:16:07 EEST 2022
+
+	  System load:  0.15               Processes:             8
+	  Usage of /:   0.4% of 250.98GB   Users logged in:       0
+	  Memory usage: 3%                 IPv4 address for eth0: 172.28.18.72
+	  Swap usage:   0%
+
+	0 updates can be installed immediately.
+	0 of these updates are security updates.
+
+
+	The list of available updates is more than a week old.
+	To check for new updates run: sudo apt update
+
+### 2. Updating the Ubuntu
+
+Let's do what the system suggests. Run:
+
+	sudo apt update
+
+and type in your password. There's probably a ton of packages that can be upgraded. Output:
+
+	...
+	Get:42 http://archive.ubuntu.com/ubuntu focal-backports/universe amd64 Packages [24.0 kB]
+	Get:43 http://archive.ubuntu.com/ubuntu focal-backports/universe Translation-en [16.0 kB]
+	Get:44 http://archive.ubuntu.com/ubuntu focal-backports/universe amd64 c-n-f Metadata [860 B]
+	Get:45 http://archive.ubuntu.com/ubuntu focal-backports/multiverse amd64 c-n-f Metadata [116 B]
+	Fetched 25.6 MB in 13s (1926 kB/s)
+	Reading package lists... Done
+	Building dependency tree
+	Reading state information... Done
+	277 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+So let's upgrade them. Type (and follow with your password if prompted):
+
+	sudo apt upgrade -y
+
+In the future you can use these two commands to keep your Ubuntu system upgraded.
 
 ### Removing the installation
 
