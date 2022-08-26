@@ -27,5 +27,5 @@ Definition of a data type that encapsulates (into one entity):
     * properties _(Also called as: attributes, variables)_ 
     * methods _(Also called as: functions)_
 
-* Object
+* Object \
 An instance (single item) of a class.
