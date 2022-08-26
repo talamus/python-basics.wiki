@@ -12,20 +12,20 @@ A way to share (and track) software code between multiple developers.
 
 ### Variable types
 
-* Numbers
+* **Numbers**
 
-* Strings
+* **Strings**
 
-* List 
+* **List** \
 _(Also called as: array, vector, ...)_
 
-* Dict(ionary)
+* **Dict**(ionary) \
 _(Also called as: associative array, hashtable, map, key-value-storage, ...)_
 
-* Class
+* **Class** \
 Definition of a data type that encapsulates (into one entity):
     * properties _(Also called as: attributes, variables)_ 
     * methods _(Also called as: functions)_
 
-* Object \
+* **Object** \
 An instance (single item) of a class.
