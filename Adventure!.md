@@ -1,0 +1,1 @@
+Here will be adventure related pages.
